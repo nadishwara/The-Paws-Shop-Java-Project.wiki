@@ -2,6 +2,8 @@ In this project, we are creating an automated system for “The Paws Shop,” a 
 Pet products can be viewed added, and searched by the cashier, but the managers have other rights, such as the access to make new cashier accounts. A use case diagram, class diagram and sequence diagram are among the UML diagrams we will create in order to model system and effectively depict its structure and behavior. In order to guarantee a scalable and maintainable system, these diagrams will show how various component interact and how Object-Oriented concept like inheritance and encapsulation are used.
 
 # Use Case Diagram.
+
+
  
 <br>The paws shop is a pet staff supplier shop, this supply store looking to automate transaction process. In this system has three roles.<br/> 
 <br>Explain Roles and it’s working process.
